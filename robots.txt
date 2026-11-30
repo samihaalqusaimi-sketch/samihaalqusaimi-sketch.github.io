@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samihaalqusaimi-sketch.github.io/sitemap.xml
